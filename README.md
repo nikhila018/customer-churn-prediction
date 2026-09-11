@@ -95,7 +95,3 @@ Pandas, NumPy
 Scikit-learn
 Logistic Regression, Random Forest
 StandardScaler
-📌 Project Status
-✅ Completed
-✅ Resume-ready
-✅ Interview-ready
